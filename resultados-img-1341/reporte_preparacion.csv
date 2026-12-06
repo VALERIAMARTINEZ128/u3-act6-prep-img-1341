@@ -1,0 +1,11 @@
+Categoría,Archivo original,Lectura,Ancho original,Alto original,Ancho preparado,Alto preparado,Valor mínimo norm.,Valor máximo norm.,Evaluación
+barcos,barco1.jpg,OK,500,375,224,224,0.02,1.0,APROBADA
+barcos,barco2.jpg,OK,495,619,224,224,0.0,1.0,APROBADA
+barcos,barco3.jpg,OK,739,415,224,224,0.0,1.0,APROBADA
+barcos,barco4.jpg,OK,500,400,224,224,0.0,1.0,APROBADA
+barcos,barco5.jpg,OK,640,453,224,224,0.0,0.992,APROBADA
+submarinos,sub1.jpg,OK,500,400,224,224,0.0,1.0,APROBADA
+submarinos,sub2.jpg,OK,739,415,224,224,0.0,1.0,APROBADA
+submarinos,sub3.jpg,OK,976,549,224,224,0.043,1.0,APROBADA
+submarinos,sub4.jpg,OK,1555,1222,224,224,0.0,0.976,APROBADA
+submarinos,sub5.jpg,OK,554,554,224,224,0.0,1.0,APROBADA
